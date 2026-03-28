@@ -70,6 +70,11 @@ AI가 귤을 오렌지로 보고 레몬을 바나나로 볼 거란 예상과는 
 <img width="2726" height="1520" alt="image" src="https://github.com/user-attachments/assets/979ccad3-ba37-40ae-b3f2-c90391c4dc04" />
 
 
+바나나 배경색깔이 하얀색인 것 뿐인 사진으로 바꿔봤더니 레몬사진을 바나나로 인식하기 시작했다.
+
+
+
+
 
 
 
