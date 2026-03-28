@@ -49,7 +49,10 @@
 
 
 
+레몬 사진을 넣고 테스트
 <img width="2761" height="1521" alt="image" src="https://github.com/user-attachments/assets/f75c94b6-5a71-4158-838c-c97041d69c6e" />
+
+AI가 귤을 오렌지로 보고 레몬을 바나나로 볼 거란 예상과는 다르게 귤을 바나나로, 레몬을 오렌지로 보았다. 이는 바나나 샘플 사진의 배경색깔이 주황,노랑색인 사진이 있기 떄문에 이 사진으로 학습을 하여 AI가 귤을 바나나로 확인한 것이다.
 
 
 
@@ -59,6 +62,15 @@
 
 
 <img width="2852" height="1552" alt="image" src="https://github.com/user-attachments/assets/765dd5a0-c8db-4b85-929a-85c03c4747a6" />
+
+
+
+
+
+<img width="2726" height="1520" alt="image" src="https://github.com/user-attachments/assets/979ccad3-ba37-40ae-b3f2-c90391c4dc04" />
+
+
+
 
 
 
